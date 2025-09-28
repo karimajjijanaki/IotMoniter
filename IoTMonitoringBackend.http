@@ -1,0 +1,6 @@
+@IoTMonitoringBackend_HostAddress = http://localhost:5036
+
+GET {{IoTMonitoringBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
